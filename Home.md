@@ -1,4 +1,4 @@
-# Git Branching Strategy for Skillbase by Theo Zahn
+# Git Branching Strategy for Skillbase 
 
 ## Overview
 This project follows a structured branching model to ensure a clean development process and maintain a stable production version at all times.
