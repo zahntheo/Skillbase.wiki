@@ -42,6 +42,6 @@ Examples:
 - Scales well with solo or team development.
 
 ## CI/CD Integration
-Our CI/CD pipeline using GitHub Actions and Vercel deploys automatically when `main` is updated. To ensure successful deployment:
+Our CI/CD pipeline using GitHub Actions and Vercel deploys automatically when a feature branch is updated. To ensure successful deployment:
 - Test code locally and/or in preview environments.
 - Use pull requests with required checks before merging to `main`.
