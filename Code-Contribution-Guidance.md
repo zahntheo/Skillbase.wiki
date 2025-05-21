@@ -9,7 +9,8 @@ This document outlines the standards for contributing code to our private projec
   - `feature/user-authentication`
   - `bugfix/image-upload-error`
 - Each team member works in their own branches to avoid conflicts.
-- more in [https://github.com/zahntheo/Skillbase/wiki#git-branching-strategy-for-skillbase](Branching Strategie)
+[Branching Strategy](https://github.com/zahntheo/Skillbase/wiki#git-branching-strategy-for-skillbase)
+
 
 ## Commit Rules
 
